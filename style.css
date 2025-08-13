@@ -1,0 +1,23 @@
+         body{
+            background-color: rgb(255, 150, 199);
+        }
+        h1{
+            text-align: center;
+            padding: 40px;
+            font-size: 40px;
+        }
+        button{
+              color: white;
+              background-color: #ef3b0e;
+              border: none;
+              font-size: 18px;
+              font-weight: 600;
+              padding: 17px 55px;
+              margin-top: 5%;
+              border-radius: 30px;
+        }
+        button:hover{
+            cursor: pointer;
+            background-color: rgb(114, 7, 28);
+            text-decoration: underline;
+        }
